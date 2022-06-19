@@ -28,17 +28,13 @@ But then there are also a lot of articles claiming that jQuery is dead or at lea
 
 ### The journey of jQuery
 
-jQuery got really popular because of the ease it gave developers to manipulate the DOM and the use of animations as a big selling point. However many developers stated that they weren't using jQuery anymore because of React. Being been to different agencies there was one common theme and that was the use of React. 
-## PHP
-
-### What is PHP?
-
-### Is PHP old?
-
-## Use in 2022
+jQuery got really popular because of the ease it gave developers to manipulate the DOM and the use of animations as a big selling point. However many developers stated that they weren't using jQuery anymore because of React. Being been to different agencies there was one common theme and that was the use of React. Having said that when developers used jQuery to build a website if they have to maintain that site today, they will still use it. Just like Vitaly Friedman still has to when consulting.
 
 ## Sources
 
 [1] [JQuery](https://jquery.com/)
 [2] [Wikipedia](https://en.wikipedia.org/wiki/JQuery)
 [3] [jQuery usage statistics](https://trends.builtwith.com/javascript/jQuery)
+
+[Is jQuery dead in 2022?](https://realtoughcandy.com/is-jquery-dead/)
+[Is JQuery dead?](https://blog.logrocket.com/using-jquery-in-2019/)
